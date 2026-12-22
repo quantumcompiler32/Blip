@@ -28,12 +28,14 @@ useful actions and show status without feeling like a tiny touchscreen.
 
 ## Project files
 
-- [Complete assembly STEP](CAD/Blip-Assembly.step)
-- [Editable build123d CAD source](CAD/blip.py) · [reference models](CAD/Reference) · [CAD dependencies](CAD/requirements.txt)
+- [FreeCAD assembly — imported editable solids](CAD/Blip-Assembly.FCStd) · [Complete assembly STEP](CAD/Blip-Assembly.step) · [Conversion verification](CAD/FreeCAD-conversion.txt)
+- [Original parametric build123d CAD source](CAD/blip.py) · [reference models](CAD/Reference) · [CAD dependencies](CAD/requirements.txt)
 - [KiCad project](PCB/Hackpad.kicad_pro) · [schematic](PCB/Hackpad.kicad_sch) · [PCB layout](PCB/Hackpad.kicad_pcb) · [Gerbers](PCB/Blip-Gerbers.zip) · [drill file](PCB/Hackpad.drl)
 - [Firmware](src/firmware) · [Print files](Print)
 - [Setup and assembly guide](START%20HERE.md) · [Fit results](CAD/Fit-results.txt) · [PCB and BOM fit audit](BOM%20Fit%20Audit.md)
 - [Fabricate journal](JOURNAL.md) · [Earlier Stasis journal](docs/Stasis-JOURNAL-June-2026.md) · [Authorship and AI-assistance context](docs/adr/0009-preserve-human-authorship-for-program-submissions.md)
+
+- [Optional generic agent tooling archive](archive/optional-agent-tooling.zip)
 
 ## Verification
 
