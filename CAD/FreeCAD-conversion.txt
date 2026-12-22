@@ -1,0 +1,16 @@
+Date: 2026-12-22
+Source: CAD/Blip-Assembly.step
+Source SHA-256: 80fc76286b22a2c07e4042961abd8a67fe5d2fce71b4ce91f8c54e4e77cd49ee
+Output: CAD/Blip-Assembly.FCStd
+Output SHA-256: a7238c060c81cf1ba0c2d7d54a97d00178fa6c8e1a07e4f556983433556a503c
+FreeCAD version: 1.0.0
+Method: STEP assembly imported directly into FreeCAD and saved as native FCStd. No geometry was redesigned.
+Source solids: 244
+FreeCAD solids: 244
+Source volume (mm^3): 202053.268915
+FreeCAD volume (mm^3): 202053.268915
+Editable Part::Feature objects: 244
+Source bounds: BoundBox (-64.625, -72.375, 0, 64.625, 72.375, 35.11)
+FreeCAD bounds: BoundBox (-64.625, -72.375, 0, 64.625, 72.375, 35.11)
+PASS: matching solid count, volume and bounding coordinates upon reopening.
+Limit: imported BRep geometry can be edited with FreeCAD part operations; it does not contain the original parametric construction history. CAD/blip.py and related files remain the original editable parametric source. This is a file-format conversion, not additional student design time or physical validation.
