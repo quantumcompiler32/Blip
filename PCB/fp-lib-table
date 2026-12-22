@@ -1,4 +1,6 @@
 (fp_lib_table
 	(version 7)
 	(lib (name "Blip")(type "KiCad")(uri "${KIPRJMOD}/Blip.pretty")(options "")(descr "Blip project footprints"))
+	(lib (name "NHD-0420CW-AB3")(type "KiCad")(uri "${KIPRJMOD}/NHD-0420CW-AB3.pretty")(options "")(descr "Blip display library"))
+	(lib (name "DM-OLED096-636")(type "KiCad")(uri "${KIPRJMOD}/DM-OLED096-636.pretty")(options "")(descr "Blip display library"))
 )
