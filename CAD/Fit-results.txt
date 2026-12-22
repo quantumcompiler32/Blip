@@ -1,0 +1,45 @@
+PASS: Lower tray with PCB seats and screw bosses is one valid closed solid
+PASS: Removable control deck is one valid closed solid
+PASS: each modeled electronic part clears both enclosure solids
+PASS: base and lid have zero volumetric overlap
+PASS: fresh board is a valid 115.25 x 130.75 x 1.51 mm solid
+PASS: center support (-15, -30) has 2.51 mm to THT pad edges
+PASS: center support (15, 31) has 3.96 mm to THT pad edges
+Case envelope: bbox: -64.62500000000591 <= x <= 64.62500000000591, -72.375 <= y <= 72.375, 8.29 <= z <= 18.31 bbox: -64.62500000000591 <= x <= 64.62500000000591, -72.375 <= y <= 72.375, 0.0 <= z <= 15.709999999999999
+Max electronics height: 35.11
+PASS: 13.8 × 11.0 mm USB-C overmold path clear
+PASS: Key 1 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 2 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 3 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 4 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 5 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 6 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 7 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 8 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 9 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 10 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 11 — nominal 1u cap exterior clear at 4 mm travel
+PASS: Key 12 — nominal 1u cap exterior clear at 4 mm travel
+PASS: SW13 — nominal 18 mm knob exterior clear at 1.5 mm travel
+PASS: SW14 — nominal 18 mm knob exterior clear at 1.5 mm travel
+PASS: 3.2 mm tail length has 1.0 mm floor clearance and clears support pads []
+PASS: screw axis (-61.075, -68.825) clears PCB and lid
+PASS: screw axis (-61.075, 68.825) clears PCB and lid
+PASS: screw axis (61.075, -68.825) clears PCB and lid
+PASS: screw axis (61.075, 68.825) clears PCB and lid
+PASS: board seats on the tray and is captured with 0.18 mm vertical play
+PASS: Blip-Base.stl is one watertight, consistently oriented mesh at Z=0. 2604 triangles. Size [129.25, 144.75, 15.71] mm.
+PASS: Blip-Lid.stl is one watertight, consistently oriented mesh at Z=0. 2600 triangles. Size [129.25, 144.75, 10.02] mm.
+
+STEP inspection: both enclosure parts passed the CAD topology and positive-volume checks.
+The assembly was re-imported with the tray, deck and electronics as three labeled groups.
+Assembly validation flagged internal self-intersections in 16 occurrences from the supplied
+component models (diodes, both displays and a XIAO subpart). These models are placement
+references. The PCB-to-case and printed-part checks passed independently.
+
+Pre-print verification
+The exported gauge is a single valid STEP solid and a single watertight STL mesh.
+The PCB seated without modeled overlap. For each axis direction the gauge
+cleared a 0.349 mm shift and constrained a 0.351 mm shift.
+Bambu Studio 2.8.2.61 sliced the base, lid, and gauge with support generation off
+using the P1S 0.4 mm reference profile, 0.20 mm layers, and Bambu PLA Basic.
