@@ -16,80 +16,30 @@ useful actions and show status without feeling like a tiny touchscreen.
 - USB-C-only power through the removable XIAO module
 - A removable MCP23017 GPIO expander and removable display connections
 
-## Bill of materials
-
-The full, quoted CSV is in [`BOM/Hackpad_final_BOM.csv`](./BOM/Hackpad_final_BOM.csv).
-It matches the current PCB: 12 keys, 12 diodes, two encoders, two 4.7 kΩ
-pull-ups, one 100 nF capacitor, the XIAO ESP32-S3, the MCP23017, and both
-display modules. The removable socket and header parts are listed separately
-because they are assembly parts rather than separate KiCad footprints.
-
-The current component total is **$97.95 USD** using the listed prices. That
-number does not include PCB fabrication, an enclosure, keycaps, encoder knobs,
-or mounting hardware. Prices are planning numbers, not a final purchase quote.
-
-## Repository Structure
-
-```text
-Blip_hackpad/
-├── BOM/                Bill of materials
-├── Images/             Schematic and PCB reference images
-├── PCB/                KiCad design files and manufacturing outputs
-├── docs/               Architecture, specifications, and validation evidence
-├── src/
-│   ├── blip-agent/     Background host event pipeline
-│   ├── control-center/ Minimal diagnostic view
-│   ├── firmware/       Complete PlatformIO project
-│   ├── shared/         Device-event and semantic-state contracts
-│   └── simulator/      Virtual Blip Device and scenario CLI
-└── test/               Foundation acceptance tests
-```
-
-## Hardware submission status
-
-The KiCad project in `PCB/` is the hardware source of truth. Automated ERC,
-DRC, schematic-parity, source-policy, and BOM checks are recorded in
-`docs/hardware/`. The Hardware Validation Gate is not a manufacturing approval:
-I still need to inspect the current STEP export, confirm connector and encoder
-clearances with the real parts, review USB-C access, and sign the final
-manufacturing checklist in [`docs/hardware/hardware-change-guide.md`](./docs/hardware/hardware-change-guide.md).
-The complete repository-versus-Macondo checklist is in
-[`docs/hardware/macondo-submission-checklist.md`](./docs/hardware/macondo-submission-checklist.md).
-
-To rerun the repository checks:
-
-```sh
-sh scripts/verify-hardware-source-of-truth.sh
-sh scripts/verify-minimal-pcb-corrections.sh
-sh scripts/verify-bom-against-pcb.sh
-sh scripts/verify-hardware-validation-gate.sh
-```
-
-## Simulator tracer scenario
-
-Node.js 22.6 or newer can run the Foundation tracer without installing
-dependencies:
-
-```sh
-npm test
-npm run --silent scenario
-npm run --silent scenario:view > /tmp/blip-control-center-diagnostic.html
-```
-
-The scenario command emits machine-readable JSON. The HTML command renders the
-same Agent observation as a minimal Control Center diagnostic view. Both outputs
-label the device as virtual, and the scenario never executes a host action.
-
-
 ## Design images
 
-![Full assembly](Images/Assembled.png)
+![Full assembly](https://raw.githubusercontent.com/quantumcompiler32/Blip/main/Previews/Assembled.png)
 
-![PCB in tray](Images/PCB-in-tray.png)
+![PCB in tray](https://raw.githubusercontent.com/quantumcompiler32/Blip/main/Previews/PCB-in-tray.png)
 
-![PCB layout](Images/PCBFront.png)
+![PCB layout](https://raw.githubusercontent.com/quantumcompiler32/Blip/main/Images/PCBFront.png)
 
-![PCB schematic](Images/PCBSchematic.png)
+![PCB schematic](https://raw.githubusercontent.com/quantumcompiler32/Blip/main/Images/PCBSchematic.png)
+
+## Project files
+
+- [Complete assembly STEP](CAD/Blip-Assembly.step)
+- [Editable build123d CAD source](CAD/blip.py) · [reference models](CAD/Reference) · [CAD dependencies](CAD/requirements.txt)
+- [KiCad project](PCB/Hackpad.kicad_pro) · [schematic](PCB/Hackpad.kicad_sch) · [PCB layout](PCB/Hackpad.kicad_pcb) · [Gerbers](PCB/Blip-Gerbers.zip) · [drill file](PCB/Hackpad.drl)
+- [Firmware](src/firmware) · [Print files](Print)
+- [Setup and assembly guide](START%20HERE.md) · [Fit results](CAD/Fit-results.txt) · [PCB and BOM fit audit](BOM%20Fit%20Audit.md)
+- [Fabricate journal](JOURNAL.md) · [Earlier Stasis journal](docs/Stasis-JOURNAL-June-2026.md) · [Authorship and AI-assistance context](docs/adr/0009-preserve-human-authorship-for-program-submissions.md)
+
+## Verification
+
+- [December 22 DRC and schematic-parity report](docs/hardware/evidence/2026-12-22-drc.rpt)
+- [December 22 ERC report (two warnings, no errors)](docs/hardware/evidence/2026-12-22-erc.rpt)
+- [Manufacturing review checklist](docs/hardware/hardware-change-guide.md) (physical fit and final sign-off pending).
 
 ## Current bill of materials (preliminary)
 
